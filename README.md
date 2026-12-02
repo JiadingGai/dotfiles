@@ -15,4 +15,5 @@ Start a session with `tmux`. For a running server, reload with
 `tmux source-file "$HOME/.config/tmux/tmux.conf"`.
 
 The prefix is `Ctrl-a`. Press `Ctrl-a` twice to switch to the previous
-window. The bottom bar shows CPU, RAM, disk usage, and battery charge.
+window. The bottom bar shows CPU, RAM, disk usage, and the power source
+(`AC` or `BAT`) with the battery charge when available.
